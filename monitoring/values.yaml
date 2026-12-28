@@ -1,0 +1,22 @@
+
+grafana:
+  enabled: true
+
+  adminUser: admin
+
+  adminPassword: "HotelAdmin123!"
+
+  service:
+    type: ClusterIP
+
+prometheus:
+  enabled: true
+
+alertmanager:
+  enabled: true
+
+prometheus-node-exporter:
+  enabled: true
+
+kube-state-metrics:
+  enabled: true
