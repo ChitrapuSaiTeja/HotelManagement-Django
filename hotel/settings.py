@@ -11,6 +11,7 @@ https://docs.djangoproject.com/en/3.0/ref/settings/
 """
 
 import os
+<<<<<<< HEAD
 from pathlib import Path
 
 
@@ -29,6 +30,22 @@ ALLOWED_HOSTS = os.environ.get(
     "DJANGO_ALLOWED_HOSTS",
     "localhost,127.0.0.1"
 ).split(",")
+=======
+
+# Build paths inside the project like this: os.path.join(BASE_DIR, ...)
+BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+# SECURITY WARNING: keep the secret key used in production secret!
+SECRET_KEY = 'cafusabcdefghiacfdeysaczdsfoapqwsbbbbbbbbbbbsaaaaaaaaaaa' #this is the dummy key
+
+# SECURITY WARNING: don't run with debug turned on in production!
+DEBUG = True
+DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
+
+
+ALLOWED_HOSTS = ['*']
+>>>>>>> 3701a28a6e646b2f44b789a27145a7111666906c
 
 
 # Application definition
@@ -47,7 +64,10 @@ INSTALLED_APPS = [
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
+<<<<<<< HEAD
     'whitenoise.middleware.WhiteNoiseMiddleware',
+=======
+>>>>>>> 3701a28a6e646b2f44b789a27145a7111666906c
     'django.contrib.sessions.middleware.SessionMiddleware',
     'django.middleware.common.CommonMiddleware',
     'django.middleware.csrf.CsrfViewMiddleware',
@@ -80,6 +100,7 @@ WSGI_APPLICATION = 'hotel.wsgi.application'
 # Database
 # https://docs.djangoproject.com/en/3.0/ref/settings/#databases
 
+<<<<<<< HEAD
 
 
 DATABASES = {
@@ -96,11 +117,33 @@ DATABASES = {
         'OPTIONS': {
             'connect_timeout': 10,
         },
+=======
+DATABASES = {
+
+    'default': {
+        'ENGINE': 'django.db.backends.sqlite3',
+        'NAME': os.path.join(BASE_DIR, 'db.sqlite3'),
+
+    # For mysql database
+    #     'ENGINE': 'django.db.backends.mysql',
+    #     'NAME': 'djangohotel',
+    #     'USER': 'root',  
+    #     'PASSWORD': '',  
+    #     'HOST': '127.0.0.1',  
+    #     'PORT': '3306',  
+    #     'OPTIONS': {  
+    #         'init_command': "SET sql_mode='STRICT_TRANS_TABLES'"  
+    #     }  
+    
+>>>>>>> 3701a28a6e646b2f44b789a27145a7111666906c
     }
 }
 
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> 3701a28a6e646b2f44b789a27145a7111666906c
 # Password validation
 # https://docs.djangoproject.com/en/3.0/ref/settings/#auth-password-validators
 
@@ -138,10 +181,14 @@ USE_TZ = True
 # https://docs.djangoproject.com/en/3.0/howto/static-files/
 
 STATIC_URL = '/static/'
+<<<<<<< HEAD
 
 STATIC_ROOT = BASE_DIR / 'staticfiles'
 STATIC_ROOT = os.path.join(BASE_DIR, 'static')
 STATICFILES_STORAGE = 'whitenoise.storage.CompressedManifestStaticFilesStorage'
+=======
+STATIC_ROOT = os.path.join(BASE_DIR, 'static')
+>>>>>>> 3701a28a6e646b2f44b789a27145a7111666906c
 
 # Forget Password 
 EMAIL_BACKED = 'django.core.mail.backends.smtp.EmialBacked'
